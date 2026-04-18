@@ -1,0 +1,4 @@
+preco_unitario = 10.50
+quantidade_em_estoque = 30
+valor_total_estoque = preco_unitario * quantidade_em_estoque
+print(f"Valor total do estoque: R$ {valor_total_estoque:.2f}")
